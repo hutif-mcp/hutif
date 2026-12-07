@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "hutif": {
+      "url": "https://hutif.com/mcp/<server_id>",
+      "headers": {
+        "X-Api-Key": "<the value you set in Hutif>"
+      }
+    }
+  }
+}

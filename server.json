@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.hutif/hutif",
+  "title": "Hutif",
+  "description": "Hosted MCP servers from spreadsheets, Google Sheets, databases and APIs. No code, read-only default.",
+  "websiteUrl": "https://hutif.com",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://hutif.com/mcp/{server_id}",
+      "variables": {
+        "server_id": {
+          "description": "Your server ID, from the MCP URL shown in your Hutif dashboard (https://hutif.com/mcp/<server_id>)",
+          "isRequired": true
+        }
+      }
+    }
+  ]
+}

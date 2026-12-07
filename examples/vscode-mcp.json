@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "hutif": {
+      "type": "http",
+      "url": "https://hutif.com/mcp/<server_id>"
+    }
+  }
+}
